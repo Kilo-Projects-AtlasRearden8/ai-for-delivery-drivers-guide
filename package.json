@@ -1,0 +1,13 @@
+{
+  "name": "ai-for-delivery-drivers-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for delivery and rideshare drivers: expense logs, mileage, customer messages, and tax notes. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "repository": {},
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
